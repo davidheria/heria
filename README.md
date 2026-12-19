@@ -1,6 +1,6 @@
-### Hi, I'm Dawid Buda
+### Hi, I'm Dawid Heria
 
-Finance & Data Professional with over 5 years of experience in financial reporting, business analysis, and cost optimization. I bridge the gap between analytical thinking, business strategy, and modern software development.
+Finance professional with 10+ years of experience in controlling, financial reporting, business partnering, and performance management within global FMCG organizations. Experienced in budgeting, forecasting, financial performance analysis, and reporting automation using Power BI and SAP. Passionate about transforming financial data into actionable business insights and driving process improvements through automation and data analysis.
 
 ---
 
@@ -30,5 +30,5 @@ Finance & Data Professional with over 5 years of experience in financial reporti
 ### Connect
 
 * **Website:** [allty.pl](https://www.allty.pl)
-* **LinkedIn:** [in/dawidbuda](https://www.linkedin.com/in/dawidbuda)
-* **Email:** buda.dawid@gmail.com
+* **LinkedIn:** [in/heriadawid](https://www.linkedin.com/in/heriadawid)
+* **Email:** dawidheria@gmail.com
